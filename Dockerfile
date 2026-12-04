@@ -54,7 +54,7 @@ COPY src/ ./src/
 # resolves, so the image parses PDFs exactly like the locked development
 # environment instead of floating to whatever docling PyPI serves today.
 # Keep the pins in sync when uv.lock is regenerated.
-RUN printf 'docling==2.148.0\ndocling-core==2.106.0\ndocling-slim==2.148.0\ndocling-parse==7.24.2\npypdfium2==5.14.0\n' > /tmp/constraints.txt \
+RUN printf 'docling==2.155.0\ndocling-core==2.109.0\ndocling-slim==2.155.0\ndocling-parse==7.28.0\npypdfium2==5.14.0\n' > /tmp/constraints.txt \
     && pip install --no-cache-dir torch torchvision \
       --index-url https://download.pytorch.org/whl/cpu \
     && pip install --no-cache-dir -c /tmp/constraints.txt .
