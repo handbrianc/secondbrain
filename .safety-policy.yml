@@ -30,7 +30,7 @@ security:
       reason: filelock advisory cluster - fixed in 4.2.1 but Safety 3.8.1 requires filelock<4.0; SecondBrain does not import filelock and the security job runs on Linux. Mirrors pyproject.toml [tool.safety]; revisit when Safety permits filelock>=4.2.1.
     SFTY-20261020-81101:
       reason: filelock advisory cluster - fixed in 4.2.1 but Safety 3.8.1 requires filelock<4.0; SecondBrain does not import filelock and the security job runs on Linux. Mirrors pyproject.toml [tool.safety]; revisit when Safety permits filelock>=4.2.1.
-    SFTY-20261020-91310:
+    SFTY-20261020-91319:
       reason: filelock advisory cluster - fixed in 4.2.1 but Safety 3.8.1 requires filelock<4.0; SecondBrain does not import filelock and the security job runs on Linux. Mirrors pyproject.toml [tool.safety]; revisit when Safety permits filelock>=4.2.1.
     SFTY-20261023-10299:
       reason: filelock advisory cluster - fixed in 4.2.1 but Safety 3.8.1 requires filelock<4.0; SecondBrain does not import filelock and the security job runs on Linux. Mirrors pyproject.toml [tool.safety]; revisit when Safety permits filelock>=4.2.1.
