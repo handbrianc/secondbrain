@@ -4,6 +4,7 @@ node_modules/
 # Python
 venv/
 .venv/
+.python-version
 env/
 *.pyc
 __pycache__/
