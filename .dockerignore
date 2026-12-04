@@ -30,6 +30,7 @@ tests
 docs
 
 # Python environments and caches
+.python-version
 .venv
 **/__pycache__
 *.py[cod]
