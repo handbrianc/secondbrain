@@ -4,3 +4,67 @@ security:
       reason: NLTK is a development-only transitive dependency and has no fixed release yet.
     SFTY-20260120-40557:
       reason: CUDA Toolkit is a development-only transitive dependency; SecondBrain does not invoke the vulnerable Nsight Systems helper.
+    # filelock 3.32.x advisory cluster (2026-10-17..2026-10-23 reports; CVE
+    # ids CVE-2026-112907..112940): fixed in 4.2.1 (CVE-2026-112936 in
+    # 4.0.9), but Safety 3.8.1 requires filelock>=3.16.1,<4.0, so a patched
+    # floor makes the dev environment unresolvable. Safety uses standard
+    # FileLock; SecondBrain does not import filelock and the security job
+    # runs on Linux. Mirrors the documented triage in pyproject.toml
+    # [tool.safety] and PIP_AUDIT_IGNORE_ARGS in scripts/security_scan.sh;
+    # revisit when Safety permits filelock>=4.2.1.
+    SFTY-20261017-54654:
+      reason: filelock advisory cluster - fixed in 4.2.1 but Safety 3.8.1 requires filelock<4.0; SecondBrain does not import filelock and the security job runs on Linux. Mirrors pyproject.toml [tool.safety]; revisit when Safety permits filelock>=4.2.1.
+    SFTY-20261017-57659:
+      reason: filelock advisory cluster - fixed in 4.2.1 but Safety 3.8.1 requires filelock<4.0; SecondBrain does not import filelock and the security job runs on Linux. Mirrors pyproject.toml [tool.safety]; revisit when Safety permits filelock>=4.2.1.
+    SFTY-20261017-72390:
+      reason: filelock advisory cluster - fixed in 4.2.1 but Safety 3.8.1 requires filelock<4.0; SecondBrain does not import filelock and the security job runs on Linux. Mirrors pyproject.toml [tool.safety]; revisit when Safety permits filelock>=4.2.1.
+    SFTY-20261020-11422:
+      reason: filelock advisory cluster - fixed in 4.2.1 but Safety 3.8.1 requires filelock<4.0; SecondBrain does not import filelock and the security job runs on Linux. Mirrors pyproject.toml [tool.safety]; revisit when Safety permits filelock>=4.2.1.
+    SFTY-20261020-13394:
+      reason: filelock advisory cluster - fixed in 4.2.1 but Safety 3.8.1 requires filelock<4.0; SecondBrain does not import filelock and the security job runs on Linux. Mirrors pyproject.toml [tool.safety]; revisit when Safety permits filelock>=4.2.1.
+    SFTY-20261020-18367:
+      reason: filelock advisory cluster - fixed in 4.2.1 but Safety 3.8.1 requires filelock<4.0; SecondBrain does not import filelock and the security job runs on Linux. Mirrors pyproject.toml [tool.safety]; revisit when Safety permits filelock>=4.2.1.
+    SFTY-20261020-25530:
+      reason: filelock advisory cluster - fixed in 4.2.1 but Safety 3.8.1 requires filelock<4.0; SecondBrain does not import filelock and the security job runs on Linux. Mirrors pyproject.toml [tool.safety]; revisit when Safety permits filelock>=4.2.1.
+    SFTY-20261020-34461:
+      reason: filelock advisory cluster - fixed in 4.2.1 but Safety 3.8.1 requires filelock<4.0; SecondBrain does not import filelock and the security job runs on Linux. Mirrors pyproject.toml [tool.safety]; revisit when Safety permits filelock>=4.2.1.
+    SFTY-20261020-81101:
+      reason: filelock advisory cluster - fixed in 4.2.1 but Safety 3.8.1 requires filelock<4.0; SecondBrain does not import filelock and the security job runs on Linux. Mirrors pyproject.toml [tool.safety]; revisit when Safety permits filelock>=4.2.1.
+    SFTY-20261020-91319:
+      reason: filelock advisory cluster - fixed in 4.2.1 but Safety 3.8.1 requires filelock<4.0; SecondBrain does not import filelock and the security job runs on Linux. Mirrors pyproject.toml [tool.safety]; revisit when Safety permits filelock>=4.2.1.
+    SFTY-20261023-10299:
+      reason: filelock advisory cluster - fixed in 4.2.1 but Safety 3.8.1 requires filelock<4.0; SecondBrain does not import filelock and the security job runs on Linux. Mirrors pyproject.toml [tool.safety]; revisit when Safety permits filelock>=4.2.1.
+    SFTY-20261023-16869:
+      reason: filelock advisory cluster - fixed in 4.2.1 but Safety 3.8.1 requires filelock<4.0; SecondBrain does not import filelock and the security job runs on Linux. Mirrors pyproject.toml [tool.safety]; revisit when Safety permits filelock>=4.2.1.
+    SFTY-20261023-24590:
+      reason: filelock advisory cluster - fixed in 4.2.1 but Safety 3.8.1 requires filelock<4.0; SecondBrain does not import filelock and the security job runs on Linux. Mirrors pyproject.toml [tool.safety]; revisit when Safety permits filelock>=4.2.1.
+    # authlib 1.7.2 advisory cluster (2026-10-27..2026-11-03 reports; CVE
+    # ids include CVE-2026-114614, CVE-2026-114619, CVE-2026-114620,
+    # CVE-2026-96760): upstream fixes are 1.9.0/1.9.1, but authlib >=1.8 is
+    # incompatible with Safety 3.8.1's httpx2 transport (verified locally:
+    # safety crashes against authlib 1.9.1), so the security job pins
+    # authlib==1.7.2. Dev-only transitive of the security tooling chain;
+    # zero authlib imports in secondbrain code. Mirrors the documented
+    # triage in pyproject.toml and PIP_AUDIT_IGNORE_ARGS in
+    # scripts/security_scan.sh; revisit when Safety ships a transport that
+    # works with authlib >=1.9.
+    SFTY-20261027-19608:
+      reason: authlib advisory cluster - fixes are 1.9.x but authlib >=1.8 is incompatible with Safety 3.8.1's httpx2 transport, so the security job pins authlib==1.7.2; dev-only transitive, zero imports in secondbrain code. Mirrors pyproject.toml [tool.safety]; revisit when Safety ships a compatible transport.
+    SFTY-20261027-32590:
+      reason: authlib advisory cluster - fixes are 1.9.x but authlib >=1.8 is incompatible with Safety 3.8.1's httpx2 transport, so the security job pins authlib==1.7.2; dev-only transitive, zero imports in secondbrain code. Mirrors pyproject.toml [tool.safety]; revisit when Safety ships a compatible transport.
+    SFTY-20261027-48432:
+      reason: authlib advisory cluster - fixes are 1.9.x but authlib >=1.8 is incompatible with Safety 3.8.1's httpx2 transport, so the security job pins authlib==1.7.2; dev-only transitive, zero imports in secondbrain code. Mirrors pyproject.toml [tool.safety]; revisit when Safety ships a compatible transport.
+    SFTY-20261027-48803:
+      reason: authlib advisory cluster - fixes are 1.9.x but authlib >=1.8 is incompatible with Safety 3.8.1's httpx2 transport, so the security job pins authlib==1.7.2; dev-only transitive, zero imports in secondbrain code. Mirrors pyproject.toml [tool.safety]; revisit when Safety ships a compatible transport.
+    SFTY-20261027-49766:
+      reason: authlib advisory cluster - fixes are 1.9.x but authlib >=1.8 is incompatible with Safety 3.8.1's httpx2 transport, so the security job pins authlib==1.7.2; dev-only transitive, zero imports in secondbrain code. Mirrors pyproject.toml [tool.safety]; revisit when Safety ships a compatible transport.
+    SFTY-20261027-79975:
+      reason: authlib advisory cluster - fixes are 1.9.x but authlib >=1.8 is incompatible with Safety 3.8.1's httpx2 transport, so the security job pins authlib==1.7.2; dev-only transitive, zero imports in secondbrain code. Mirrors pyproject.toml [tool.safety]; revisit when Safety ships a compatible transport.
+    SFTY-20261027-80860:
+      reason: authlib advisory cluster - fixes are 1.9.x but authlib >=1.8 is incompatible with Safety 3.8.1's httpx2 transport, so the security job pins authlib==1.7.2; dev-only transitive, zero imports in secondbrain code. Mirrors pyproject.toml [tool.safety]; revisit when Safety ships a compatible transport.
+    SFTY-20261027-94944:
+      reason: authlib advisory cluster - fixes are 1.9.x but authlib >=1.8 is incompatible with Safety 3.8.1's httpx2 transport, so the security job pins authlib==1.7.2; dev-only transitive, zero imports in secondbrain code. Mirrors pyproject.toml [tool.safety]; revisit when Safety ships a compatible transport.
+    SFTY-20261030-05022:
+      reason: authlib advisory cluster - fixes are 1.9.x but authlib >=1.8 is incompatible with Safety 3.8.1's httpx2 transport, so the security job pins authlib==1.7.2; dev-only transitive, zero imports in secondbrain code. Mirrors pyproject.toml [tool.safety]; revisit when Safety ships a compatible transport.
+    SFTY-20261103-70016:
+      reason: authlib advisory cluster - fixes are 1.9.x but authlib >=1.8 is incompatible with Safety 3.8.1's httpx2 transport, so the security job pins authlib==1.7.2; dev-only transitive, zero imports in secondbrain code. Mirrors pyproject.toml [tool.safety]; revisit when Safety ships a compatible transport.
