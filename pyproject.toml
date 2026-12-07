@@ -29,7 +29,7 @@ dependencies = [
     # the Oct-26 CI runs); raise the caps only after verifying a newer
     # release end to end, and keep the uv.lock pins / Dockerfile constraints
     # in sync (see Dockerfile "pins the docling family" comment).
-    "docling>=2.155.0,<2.156.0",  # Caps raised from the 2.142.x known-good set after 2.148.0 verified end to end (full CI gates)
+    "docling>=2.156.0,<2.157.0",  # Caps raised from the 2.142.x known-good set after 2.148.0 verified end to end (full CI gates)
     "docling-core>=2.109.0,<2.110.0",  # Core types - required by docling-parse 7.24.x
     "docling-parse>=7.28.0,<7.29.0",  # Floor excludes 7.21.x-7.22.0 word/space-loss regression (docling-parse #355/#359, fixed by PR #361)
     "qdrant-client>=1.20.0",  # Qdrant vector DB client - production storage backend
