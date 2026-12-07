@@ -1,7 +1,7 @@
 # Runtime dependencies (pinned for reproducibility)
 # Generated from pyproject.toml dependencies section
 click>=8.5.1
-docling>=2.155.0,<2.156.0
+docling>=2.156.0,<2.157.0
 docling-core>=2.109.0,<2.110.0
 docling-parse>=7.28.0,<7.29.0
 httpx>=0.28.1
