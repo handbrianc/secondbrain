@@ -10,7 +10,7 @@ annotated-doc==0.0.5
     # via typer
 annotated-types==0.8.0
     # via pydantic
-anthropic==2.8.0
+anthropic==2.17.0
     # via -r requirements.in
 anyio==4.15.1
     # via
@@ -32,7 +32,7 @@ certifi==2026.7.22
     #   requests
 charset-normalizer==3.5.2
     # via requests
-click==8.5.0
+click==8.5.1
     # via
     #   -r requirements.in
     #   huggingface-hub
@@ -51,22 +51,22 @@ defusedxml==0.7.1
     #   docling-slim
 dill==0.4.1
     # via multiprocess
-doclang==0.9.0
+doclang==0.10.1
     # via docling-core
-docling==2.148.0
+docling==2.155.0
     # via -r requirements.in
-docling-core[chunking]==2.106.0
+docling-core[chunking]==2.109.0
     # via
     #   -r requirements.in
     #   docling-parse
     #   docling-slim
 docling-ibm-models==4.0.4
     # via docling-slim
-docling-parse==7.24.2
+docling-parse==7.28.0
     # via
     #   -r requirements.in
     #   docling-slim
-docling-slim[standard]==2.148.0
+docling-slim[standard]==2.155.0
     # via docling
 docstring-parser==0.18.0
     # via anthropic
@@ -155,7 +155,7 @@ multiprocess==0.70.19
     # via mpire
 networkx==3.7
     # via torch
-numpy==2.5.4
+numpy==2.5.5
     # via
     #   -r requirements.in
     #   accelerate
@@ -214,7 +214,7 @@ olefile==0.47
     # via python-oxmsg
 omegaconf==2.4.0
     # via rapidocr
-openai==3.49.0
+openai==3.65.0
     # via -r requirements.in
 opencv-python-headless==5.0.0.93
     # via rapidocr
@@ -255,7 +255,7 @@ psutil==7.2.2
     # via accelerate
 pyclipper==1.4.0
     # via rapidocr
-pydantic==2.14.3
+pydantic==2.14.4
     # via
     #   -r requirements.in
     #   anthropic
@@ -264,9 +264,9 @@ pydantic==2.14.3
     #   docling-slim
     #   openai
     #   pydantic-settings
-pydantic-core==2.50.4
+pydantic-core==2.50.5
     # via pydantic
-pydantic-settings==2.16.2
+pydantic-settings==2.16.4
     # via
     #   -r requirements.in
     #   docling-core
