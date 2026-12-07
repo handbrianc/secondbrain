@@ -68,7 +68,7 @@ paramiko>=5.1.0
 PyJWT>=2.15.1
 pyasn1>=0.6.5
 pyopenssl>=26.4.0
-idna>=3.20
+idna>=3.21
 wheel>=0.48.0
 werkzeug>=3.1.9
 
